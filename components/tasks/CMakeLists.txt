@@ -1,0 +1,13 @@
+idf_component_register(
+  SRCS
+    "src/control_task.cpp"
+    "src/uwb_task.cpp"
+    "src/sampling_task.cpp"
+    "src/storage_task.cpp"
+    "src/ble_task.cpp"
+  INCLUDE_DIRS
+    "include"
+  REQUIRES
+    rtos
+    common
+)
